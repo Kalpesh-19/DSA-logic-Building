@@ -18,6 +18,7 @@ int sumOfDigits(int n) {
 int main() {
 
     int n;
+    cout << "Enter the Number : "; 
     cin >> n;
 
     cout << "sum of digits : " << sumOfDigits(n) << endl;
